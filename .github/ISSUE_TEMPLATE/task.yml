@@ -26,7 +26,7 @@ body:
     validations:
       required: true
   - type: textarea
-    id: Checklist
+    id: checklist
     attributes:
       label: Checklist
       description: Sub-tasks
