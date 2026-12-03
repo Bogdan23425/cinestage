@@ -1,0 +1,33 @@
+name: Task from SRS
+description: A task T-xxx from section 13 of the SRS
+title: "T-xxx: "
+body:
+  - type: input
+    id: requirements
+    attributes:
+      label: Requirements
+      description: Requirement IDs from the SRS
+      placeholder: AUTH-03, AUTH-07
+    validations:
+      required: true
+  - type: textarea
+    id: goal
+    attributes:
+      label: Goal
+      description: What this task achieves and why
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria
+      description: Copied from the SRS
+      value: "- [ ] "
+    validations:
+      required: true
+  - type: textarea
+    id: Checklist
+    attributes:
+      label: Checklist
+      description: Sub-tasks
+      value: "- [ ] "
