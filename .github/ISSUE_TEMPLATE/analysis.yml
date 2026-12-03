@@ -1,0 +1,30 @@
+name: Analysis or experiment
+description: A task A-xx or E-xx from section 9 of the SRS
+title: "A-xx: "
+labels: ["type:analysis"]
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: Question
+      description: What we want to find out
+    validations:
+      required: true
+  - type: textarea
+    id: hypothesis
+    attributes:
+      label: Hypothesis
+    validations:
+      required: true
+  - type: textarea
+    id: method
+    attributes:
+      label: Method
+      description: Data, tools, how the result is measured
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Result
+      description: Filled in when the work is done
